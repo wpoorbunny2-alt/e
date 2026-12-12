@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/leather_helmet"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1012
+      },
+      "model": "minecraft:item/chesssmp/king_crown_black"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1013
+      },
+      "model": "minecraft:item/chesssmp/king_crown_white"
+    }
+  ]
+}

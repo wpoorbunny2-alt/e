@@ -1,0 +1,14 @@
+name: ChessSMP
+version: 2.0.0
+main: com.chesssmp.ChessSMP
+api-version: '1.21.11'
+author: ChessSMP
+description: Chess-themed SMP gameplay plugin for Paper 1.21.11.
+commands:
+  chess:
+    description: Open the Royal Chessboard or manage ChessSMP
+    usage: /chess [board|piece|revive <player>|reload]
+permissions:
+  chesssmp.admin:
+    description: Allows ChessSMP administration commands
+    default: op
